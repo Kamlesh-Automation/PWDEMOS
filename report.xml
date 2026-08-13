@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.885108">
+<testsuite name="Visualtesting.spec.ts" timestamp="2026-08-12T14:31:40.837Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.409" errors="0">
+<testcase name="Visual testing" classname="Visualtesting.spec.ts" time="4.409">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3604","title test","chromium","2026-08-12","failed","2026-08-12","","Reporter.spec.ts","",""
+"","3919","logotest","chromium","2026-08-12","passed","2026-08-12","","Reporter.spec.ts","",""
+"","4561","search test","chromium","2026-08-12","passed","2026-08-12","","Reporter.spec.ts","",""
